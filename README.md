@@ -45,7 +45,7 @@ The project aims to support better HR decision-making through Data Analysis, Mac
 8. Model Evaluation
 9. Feature Importance Analysis
 10. Employee Attrition Risk Analysis
-11. Power BI Dashboard Development (Planned)
+11. Power BI Dashboard 
 
 ## 🤖 Machine Learning Models
 
